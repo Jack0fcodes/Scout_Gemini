@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "roblox-devforum-3289012",
+    "platform": "Roblox DevForum",
+    "source": "Cinnamon Software",
+    "author": "jackcinnamonsoftware",
+    "title": "[Hiring] Roblox Thumbnail Marketing Artist | Cinnamon Software",
+    "content": "We're hiring a Roblox Thumbnail Marketing Artist to own the thumbnails players see on Roblox for our games, launches and updates. You'll work directly with our game teams and take your ideas from rough sketches to finished 2D artwork. Apply directly via Roblox DevForum with your portfolio and time zone.",
+    "url": "https://devforum.roblox.com/t/hiring-roblox-thumbnail-marketing-artist-cinnamon-software/5006480",
+    "quality": "High Quality",
+    "budget": "Paid (USD)",
+    "created_at": "2026-11-27T00:00:00Z"
+  },
+  {
     "post_id": "polycount-242",
     "platform": "Polycount",
     "source": "Polycount Forums",
@@ -33,6 +45,18 @@
     "url": "https://itch.io/t/4334335/lfs-paid-revshare-pixel-art-monster-master",
     "quality": "High Quality",
     "budget": "Paid + RevShare",
+    "created_at": "2026-11-18T00:00:00Z"
+  },
+  {
+    "post_id": "polycount-236676",
+    "platform": "Polycount",
+    "source": "Aetherian Studios",
+    "author": "Aetherian Studios",
+    "title": "[PAID][Remote] 3D Character Artist for a Player-Customizable Character System – Milestone 1 at $40/hr",
+    "content": "We're Aetherian Studios, a small indie team building a platform for tabletop RPGs. Our living-map feature, Forager, puts each player's character on a 2.5D map where they walk, talk and emote. We're looking for a 3D character artist to build the modular character kit every player creates their hero from. Paid test: $40/hr, capped at 25 hours ($1,000). Total project payment across all milestones is approximately $6,000. Apply via Polycount or thread contact instructions.",
+    "url": "https://polycount.com/discussion/239519/paid-remote-3d-character-artist-for-a-player-customizable-character-system-milestone-1-at-40-hr",
+    "quality": "High Quality",
+    "budget": "$40/hr (up to $6,000 total)",
     "created_at": "2026-11-18T00:00:00Z"
   },
   {
@@ -106,6 +130,18 @@
     "quality": "High Quality",
     "budget": "Pay per page / Rev share",
     "created_at": "2026-11-12T00:00:00Z"
+  },
+  {
+    "post_id": "roblox-devforum-3284561",
+    "platform": "Roblox DevForum",
+    "source": "Defegne",
+    "author": "Defegne",
+    "title": "Looking for one 2D Concept Artist and one female Voice Actor",
+    "content": "Hi there! My name is Mithran, and I'm a writer/programmer looking to make an RPG/Visual Novel style game. I'm looking for an artist that can do 2D illustrations as concept art. I like the Riot Games semi-realistic style. We are paying USD via PayPal for commercial use of assets. Budget: Trying to keep things under $200 but willing to negotiate. Contact on Developer Forum.",
+    "url": "https://devforum.roblox.com/t/looking-for-one-2d-concept-artist-and-one-female-voice-actor/4987033",
+    "quality": "Medium",
+    "budget": "$200 USD",
+    "created_at": "2026-11-11T19:30:00Z"
   },
   {
     "post_id": "artstation-job-digital-artist-illustrator-branch",
@@ -1762,41 +1798,5 @@
     "quality": "Medium",
     "budget": "Per asset (Negotiable)",
     "created_at": "2026-08-25T00:00:00Z"
-  },
-  {
-    "post_id": "itchio-gloomhollow-pixel-art",
-    "platform": "itch.io",
-    "source": "itch.io Help Wanted or Offered",
-    "author": "theKingBrioche",
-    "title": "looking for pixel art for my dark fantasy RPG",
-    "content": "Hey, I'm working on a game called Gloomhollow — dark fantasy, tactics-style combat, card-based dungeon runs, built in Godot. Looking for a 2D pixel artist for character sprites, portraits, and asset work. Contact via Discord.",
-    "url": "https://itch.io/t/3938201/looking-for-pixel-art-for-my-dark-fantasy-rpg",
-    "quality": "High Quality",
-    "budget": "",
-    "created_at": "2026-08-24T18:00:00Z"
-  },
-  {
-    "post_id": "itchio-makisgames-pixel-artist",
-    "platform": "itch.io",
-    "source": "itch.io Help Wanted or Offered",
-    "author": "MakisGames",
-    "title": "[$50] [Rev-Share] [Art] Looking for pixel artist for an in-progress game",
-    "content": "Hey! I'm looking for a 2D pixel artist to work with me on the art for my game as a whole (not just individual sprites). Offering $50 upfront plus revenue share.",
-    "url": "https://itch.io/t/3938010/50-rev-share-art-looking-for-pixel-artist-for-an-in-progress-game",
-    "quality": "Medium",
-    "budget": "$50 + Rev-Share",
-    "created_at": "2026-08-24T11:00:00Z"
-  },
-  {
-    "post_id": "itchio-heavenx-pixel-icon-set",
-    "platform": "itch.io",
-    "source": "itch.io Help Wanted or Offered",
-    "author": ">:)",
-    "title": "[Art] [Pixel Art] [Paid] Seeking artist for 90's Computer pixel art icon set",
-    "content": "About the project: HeavenX is a first person deck building arena shooter with immersive sim elements, set in an alternate 90's computer aesthetic. Seeking artist for 90's computer pixel art icon set.",
-    "url": "https://itch.io/t/3938050/art-pixel-art-paid-seeking-artist-for-90s-computer-pixel-art-icon-set",
-    "quality": "High Quality",
-    "budget": "Paid",
-    "created_at": "2026-08-24T09:00:00Z"
   }
 ]
