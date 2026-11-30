@@ -36,6 +36,18 @@
     "created_at": "2026-11-25T00:00:00Z"
   },
   {
+    "post_id": "itch.io-2.2.2",
+    "platform": "itch.io",
+    "source": "Help Wanted or Offered",
+    "author": "Morhl",
+    "title": "[LFS] [Hobby] [RevShare][Unity] Seeking Long-Term 2D Artist/Creative Partners",
+    "content": "Seeking a long-term 2D artist and creative partner for an indie game development project built in Unity. Revenue share structure.",
+    "url": "https://itch.io/t/7465207/lfs-hobby-revshareunity-seeking-long-term-2d-artistcreative-partners",
+    "quality": "Medium",
+    "budget": "RevShare",
+    "created_at": "2026-11-19T00:00:00Z"
+  },
+  {
     "post_id": "itchio-kaloth-monstermaster",
     "platform": "itch.io",
     "source": "Help Wanted or Offered - itch.io",
@@ -202,6 +214,18 @@
     "quality": "High Quality",
     "budget": "RevShare",
     "created_at": "2026-11-09T07:43:00Z"
+  },
+  {
+    "post_id": "itch.io-3.2.3",
+    "platform": "itch.io",
+    "source": "Help Wanted or Offered",
+    "author": "Maryam Teima",
+    "title": "[2D ENV. & PROPS ARTIST] Hiring for Card Game 3-6 months production [REV SHARE]",
+    "content": "2D Artist Roles: Illustrating 2D walls, roofs & floors projected on planes of the 3D environment. Create 2D isometric props to be placed in the 3D environment. The game follows a 12 year old and his passion with playing cards. We are looking to expand the team to build a playable demo (MVP) to publish to kickstarter. Payment: Revenue share split equally amongst all members, with a written contract/agreement. Part-time commitment: ~28hrs/week.",
+    "url": "https://itch.io/t/7341570/2d-env-props-artist-hiring-for-card-game-3-6-months-production-rev-share",
+    "quality": "High Quality",
+    "budget": "Rev Share",
+    "created_at": "2026-11-07T00:00:00Z"
   },
   {
     "post_id": "itchio-t-2591604",
@@ -477,6 +501,18 @@
     "url": "https://itch.io/t/7186628/lfs-rev-share-2d-artist-needed-for-a-card-game-inspired-in-a-boardgame-prototype-video-included",
     "quality": "Medium",
     "budget": "Rev Share (50/50)",
+    "created_at": "2026-10-27T00:00:00Z"
+  },
+  {
+    "post_id": "itch.io-3.2.8",
+    "platform": "itch.io",
+    "source": "Help Wanted or Offered",
+    "author": "Hexbit Studios",
+    "title": "[LFS] [Paid] [Pixel Art] Part-time animator for an HD-2D dungeon crawler",
+    "content": "Looking for a pixel art animator for an HD-2D dungeon crawler. Rate is $25 to $40/hr. Email jack@hexbitstudios.com with your portfolio (animated characters up front), your rate, and your availability.",
+    "url": "https://itch.io/t/7243290/lfs-paid-pixel-art-part-time-animator-for-an-hd-2d-dungeon-crawler-25-to-40hr",
+    "quality": "High Quality",
+    "budget": "$25 to $40/hr",
     "created_at": "2026-10-27T00:00:00Z"
   },
   {
@@ -1762,41 +1798,5 @@
     "quality": "High Quality",
     "budget": "$100",
     "created_at": "2026-08-27T00:00:00Z"
-  },
-  {
-    "post_id": "itch.io-adventure-team-artist",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered",
-    "author": "TheMusicMaker",
-    "title": "[Team][Coder][Artist] I'm seeking a team to start a new game with.",
-    "content": "Hello everyone. I'm looking for a group of people who want to start something great. I would love to make an in depth adventure game with a team. I myself am a composer and would really want to make a good game that we could sell and make money off.",
-    "url": "https://itch.io/t/4720194/teamcoderartistim-seeking-a-team-to-start-a-new-game-with",
-    "quality": "Medium",
-    "budget": "Rev-Share / Commercial",
-    "created_at": "2026-08-26T18:00:00Z"
-  },
-  {
-    "post_id": "artstation-freelance-digital-painter",
-    "platform": "ArtStation",
-    "source": "Jobs - ArtStation",
-    "author": "ArtStation Client",
-    "title": "Freelance Digital Painter",
-    "content": "Seeking a high-skill digital artist to enhance a set of existing fantastical / conceptual images and elevate them to a photorealistic, cinematic level. Ideal for a digital painter, concept artist, matte painter, or VFX digital artist to refine lighting, shadows, materials, textures, depth, and atmospheric realism. Competitive pay based on experience and scope.",
-    "url": "https://www.artstation.com/jobs/g7ro",
-    "quality": "High Quality",
-    "budget": "",
-    "created_at": "2026-08-25T00:00:00Z"
-  },
-  {
-    "post_id": "artstation-candlepunk-boardgame-artist",
-    "platform": "ArtStation",
-    "source": "ArtStation Jobs",
-    "author": "Independent Board Game Creator",
-    "title": "Artist - Board Game",
-    "content": "Seeking an artist for a candlepunk adventure board game. Assets include medieval cybernetics, enemies, environments, and layouts (backgrounds, icons, etc). Payment is per asset and can be negotiated.",
-    "url": "https://www.artstation.com/jobs/lQlP",
-    "quality": "Medium",
-    "budget": "Per asset (Negotiable)",
-    "created_at": "2026-08-25T00:00:00Z"
   }
 ]
