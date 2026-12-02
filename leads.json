@@ -36,6 +36,18 @@
     "created_at": "2026-11-25T00:00:00Z"
   },
   {
+    "post_id": "itchio-intakegames-vn",
+    "platform": "itch.io",
+    "source": "Intake Games",
+    "author": "Intake Games",
+    "title": "[LFS] Looking for an Artist to Join Our Indie Visual Novel Project!",
+    "content": "Hello everyone! I'm currently developing an independent visual novel set in Brazil in 2013, featuring an anime-inspired art style. I'm looking for an artist interested in joining the project as a creative partner, primarily working on 2D backgrounds (~9 backgrounds for demo) and potentially CG illustrations in the future. Potential future revenue-sharing arrangements.",
+    "url": "https://itch.io/t/3984021/looking-for-an-artist-to-join-our-indie-vn-project",
+    "quality": "Medium",
+    "budget": "Rev-share",
+    "created_at": "2026-11-23T00:00:00Z"
+  },
+  {
     "post_id": "itch.io-2.2.2",
     "platform": "itch.io",
     "source": "Help Wanted or Offered",
@@ -69,6 +81,18 @@
     "url": "https://polycount.com/discussion/239519/paid-remote-3d-character-artist-for-a-player-customizable-character-system-milestone-1-at-40-hr",
     "quality": "High Quality",
     "budget": "$40/hr (up to $6,000 total)",
+    "created_at": "2026-11-18T00:00:00Z"
+  },
+  {
+    "post_id": "polycount-236166",
+    "platform": "Polycount",
+    "source": "itsmeboky",
+    "author": "itsmeboky",
+    "title": "[PAID][Remote] 3D Character Artist for a Player-Customizable Character System – Milestone 1 at $40/hr",
+    "content": "We're Aetherian Studios, a small indie team building a platform for tabletop RPGs. Our living-map feature, Forager, puts each player's character on a 2.5D map where they walk, talk and emote. We're looking for a 3D character artist to build the modular character kit every player creates their hero from. Paid test: $40/hr, capped at 25 hours ($1,000). Total project across all milestones: about $6,000.",
+    "url": "https://polycount.com/discussion/236166/paid-remote-3d-character-artist-for-a-player-customizable-character-system-milestone-1-at-40-hr",
+    "quality": "High Quality",
+    "budget": "$40/hr ($6,000 total)",
     "created_at": "2026-11-18T00:00:00Z"
   },
   {
@@ -204,6 +228,18 @@
     "created_at": "2026-11-10T00:00:00Z"
   },
   {
+    "post_id": "polycount-236154",
+    "platform": "Polycount",
+    "source": "HuntedCowGames",
+    "author": "HuntedCowGames",
+    "title": "[Paid] Outsource: 3D Hard-Surface Artists for Sci-Fi Station Modules",
+    "content": "Hi all! We're Hunted Cow (huntedcow.com), an established games studio working on an unannounced sci-fi project. We're looking to outsource a set of space station modules to freelance 3D hard-surface artists or art studios. Contact: outsourcing@huntedcow.com",
+    "url": "https://polycount.com/discussion/236154/paid-outsource-3d-hard-surface-artists-for-sci-fi-station-modules-photoshop-textures-game-ready-paid-test",
+    "quality": "High Quality",
+    "budget": "Paid test / Contract",
+    "created_at": "2026-11-10T00:00:00Z"
+  },
+  {
     "post_id": "lemmasoft-71401",
     "platform": "Lemma Soft Forums",
     "source": "We are a Free Project looking for Partners",
@@ -276,6 +312,18 @@
     "created_at": "2026-11-05T00:00:00Z"
   },
   {
+    "post_id": "polycount-236162",
+    "platform": "Polycount",
+    "source": "vxzly",
+    "author": "vxzly",
+    "title": "[PAID] Blender Artist Needed — Fit Existing Medieval Armor to CK3 Character Body",
+    "content": "Hi! I'm developing a Crusader Kings III: A Game of Thrones submod and need help fitting an existing, detailed medieval plate armor set onto the game's male character body. What I already have: Complete textured armor mesh (GLB), original CK3 male body and skeleton. Please send examples of similar work and a fixed-price quote.",
+    "url": "https://polycount.com/discussion/236162/paid-blender-artist-needed-fit-existing-medieval-armor-to-ck3-character-body",
+    "quality": "Medium",
+    "budget": "Fixed-price quote",
+    "created_at": "2026-11-04T00:00:00Z"
+  },
+  {
     "post_id": "itchio-synookyii-cherry-electra",
     "platform": "itch.io",
     "source": "2D Art Board",
@@ -297,6 +345,18 @@
     "url": "https://polycount.com/discussion/239429/paid-remote-lead-game-artist-hands-on-art-director-stylized-2d-2-5d-unity",
     "quality": "High Quality",
     "budget": "",
+    "created_at": "2026-11-03T00:00:00Z"
+  },
+  {
+    "post_id": "polycount-236141",
+    "platform": "Polycount",
+    "source": "l2succes",
+    "author": "l2succes",
+    "title": "[PAID] Stylized 3D artist to help polish a mobile game (characters, outfits, world)",
+    "content": "We're making Catchin' Feelings, a mobile game for iOS and Android (React Native + three.js). Players walk around a small 3D town as their own chunky, clay-style cartoon character. We're looking for an experienced stylized 3D artist to take it the rest of the way and make the game look finished. Pay: hourly, at the rate you quote, paid when work is delivered.",
+    "url": "https://polycount.com/discussion/236141/paid-stylized-3d-artist-to-help-polish-a-mobile-game-characters-outfits-world",
+    "quality": "High Quality",
+    "budget": "Hourly",
     "created_at": "2026-11-03T00:00:00Z"
   },
   {
@@ -1726,65 +1786,5 @@
     "quality": "High Quality",
     "budget": "",
     "created_at": "2026-08-31T18:00:00Z"
-  },
-  {
-    "post_id": "itchio-3932821",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered",
-    "author": "Solo Dev",
-    "title": "Seeking 3D artist to collaborate on cohesive asset pack",
-    "content": "I'm building a first-person exploration / story discovery 'toy' set in an endless, slightly-wrong 1975–1995 office building — no enemies, no objectives, no HUD. Backrooms idea, but no horror, no critters. Nothing starts or ends here. This is paid, and I'm a solo dev with no fixed deadline — steady work you can pick up alongside other projects. I need three things in large variety: office objects (desks, phones, filing cabinets, etc.), tileable wallpaper/wall/floor textures, and a small set of specific 'character' objects built to specific briefs.",
-    "url": "https://itch.io/t/3932821/godotartpaid-seeking-artist-to-collaborate-on-develop-of-cohesive-asset-pack",
-    "quality": "High Quality",
-    "budget": "Paid",
-    "created_at": "2026-08-31T00:00:00Z"
-  },
-  {
-    "post_id": "itch.io-godot-asset-pack",
-    "platform": "itch.io",
-    "source": "srummelil",
-    "author": "srummelil",
-    "title": "Seeking artist to collaborate on develop of cohesive asset pack",
-    "content": "[Godot][Art][Paid] Seeking artist to collaborate on develop of cohesive asset pack. Contact via itch.io topic reply.",
-    "url": "https://itch.io/t/6878554/godotartpaid-seeking-artist-to-collaborate-on-develop-of-cohesive-asset-pack",
-    "quality": "High Quality",
-    "budget": "Paid",
-    "created_at": "2026-08-31T00:00:00Z"
-  },
-  {
-    "post_id": "itchio-raine-3d-fantasy-game",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered",
-    "author": "Raine",
-    "title": "[PAID] [lore/mechanics writer] [programer] [artist] 3D fantasy game",
-    "content": "hello! I'm working on developing a 3D fantasy game and I'm looking for some extra help! This is a paid opportunity!! Payment based on your rates, we can discuss privately! My discord is raindrop_zz. My game features a story rich, high fantasy D&D inspired world with a vampire apocalypse. I will be needing character artists and concept artists for environments and props following a pretty anime-like style. If interested, reach out on discord.",
-    "url": "https://itch.io/t/3980100/paid-loremechanics-writer-programer-artist-3d-fantasy-game",
-    "quality": "High Quality",
-    "budget": "",
-    "created_at": "2026-08-29T20:00:00Z"
-  },
-  {
-    "post_id": "artstation-dark-fantasy-overpaint-artist",
-    "platform": "ArtStation",
-    "source": "Brightstone Publishing",
-    "author": "Brightstone",
-    "title": "Digital Concept Artist for Overpainting References",
-    "content": "We are a book publishing company seeking an artist for our dark fantasy novel series. We pay $60 per image ($1,200 - $1,500 per month for around 20-25 images). Tasks involve creating detailed fantasy character portraits, expressions, and background artwork.",
-    "url": "https://www.artstation.com/jobs/XrL9",
-    "quality": "High Quality",
-    "budget": "$1200-$1500 / month ($60/image)",
-    "created_at": "2026-08-28T00:00:00Z"
-  },
-  {
-    "post_id": "polycount-opsive-first-person-animator",
-    "platform": "Polycount",
-    "source": "Freelance Job Postings",
-    "author": "opsive",
-    "title": "[Paid] First-Person Gameplay Animator – Blender / Unity",
-    "content": "We are Opsive, the developer of the Ultimate Character Controller for the Unity Asset Store. We are looking for a freelance animator to help improve and polish our existing first-person animation library. This is paid contract work and can be done remotely.",
-    "url": "https://polycount.com/discussion/239061/paid-first-person-gameplay-animator-blender-unity",
-    "quality": "High Quality",
-    "budget": "",
-    "created_at": "2026-08-27T08:09:00Z"
   }
 ]
