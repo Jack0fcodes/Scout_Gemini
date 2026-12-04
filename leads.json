@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "itchio-interrealm-20261201",
+    "platform": "itch.io",
+    "source": "Help Wanted or Offered",
+    "author": "Interrealm Games",
+    "title": "Looking for an Artist to help make key and concept art",
+    "content": "Hello! I'm looking for someone to make art both key and concept. Meaning like for themes and banners, as well as general key art for the game project.",
+    "url": "https://itch.io/board/10020/help-wanted-or-offered?before=14599537",
+    "quality": "Medium",
+    "budget": "",
+    "created_at": "2026-12-01T00:00:00Z"
+  },
+  {
     "post_id": "roblox-devforum-3289012",
     "platform": "Roblox DevForum",
     "source": "Cinnamon Software",
@@ -57,6 +69,18 @@
     "url": "https://itch.io/t/3984021/looking-for-an-artist-to-join-our-indie-vn-project",
     "quality": "Medium",
     "budget": "Rev-share",
+    "created_at": "2026-11-23T00:00:00Z"
+  },
+  {
+    "post_id": "itchio-intakegames-20261123",
+    "platform": "itch.io",
+    "source": "Help Wanted or Offered",
+    "author": "Intake Games",
+    "title": "Looking for an Artist to Join Our Indie Visual Novel Project!",
+    "content": "Developing an independent visual novel set in Brazil in 2013 with an anime-inspired art style. Looking for a 2D background and CG artist to join as a creative partner. Approximately 9 backgrounds needed for the current demo. Contact via thread portfolio submission.",
+    "url": "https://itch.io/t/7501161/looking-for-an-artist-to-join-our-indie-vn-project",
+    "quality": "Medium",
+    "budget": "Revenue Share",
     "created_at": "2026-11-23T00:00:00Z"
   },
   {
@@ -1762,29 +1786,5 @@
     "quality": "High Quality",
     "budget": "$12,500",
     "created_at": "2026-09-01T09:00:00Z"
-  },
-  {
-    "post_id": "artstation-2d-cat-creature-artist",
-    "platform": "ArtStation",
-    "source": "ArtStation Jobs",
-    "author": "Indie Game Studio",
-    "title": "2D Character Artist and Animator",
-    "content": "We are a small, veteran indie team (AAA/Mobile background) developing a 2D cat-themed creature collector/platform game for future mobile release. Seeking an artist to work on defining visual tone, create 2D assets for the game, characters, and background elements, plus 2D platformer animation sets. Fully paid, remote, freelance position.",
-    "url": "https://www.artstation.com/jobs/5yA2",
-    "quality": "High Quality",
-    "budget": "Competitive Freelance Rates",
-    "created_at": "2026-09-01T00:00:00Z"
-  },
-  {
-    "post_id": "itchio-xioncstudio-fantasy-game-artist",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered",
-    "author": "xioncstudio",
-    "title": "[PAID] [2D ART] [SPRITES] [GODOT] Looking for a fantasy game artist",
-    "content": "Hello! I'm a solo indie developer working on a colourful heroic-fantasy world. I'm looking for a 2D artist who can create sprites. The target style is saturated, stylised heroic fantasy with clear silhouettes and a slightly chibi/game-readable feel. Final production artwork must be fully human-made and AI-free. Please reply with your portfolio, relevant game-art examples, rates, and availability. Contact: contact@xioncstudio.com",
-    "url": "https://itch.io/t/3981234/paid-2d-art-sprites-godot-looking-for-a-fantasy-game-artist",
-    "quality": "High Quality",
-    "budget": "",
-    "created_at": "2026-08-31T18:00:00Z"
   }
 ]
