@@ -1774,17 +1774,5 @@
     "quality": "Medium",
     "budget": "Revshare / Deferred Fixed Sum",
     "created_at": "2026-09-01T12:00:00Z"
-  },
-  {
-    "post_id": "opac-creativetides-2026",
-    "platform": "Oxnard Performing Arts Center",
-    "source": "OPAC Calls for Artists",
-    "author": "Oxnard Performing Arts Center Nonprofit / Channel Islands Harbor",
-    "title": "Creative Tides Artist-in-Residence Commission",
-    "content": "Inviting artists to apply for Creative Tides, a four-month artist-in-residence program exploring the connection between our coastal environment, community stewardship, and ocean stories. The selected artist will receive a $10,000 stipend plus a separate $2,500 project budget for materials, workshops, and community engagement.",
-    "url": "https://www.oxnardperformingarts.org/creative-tides.html",
-    "quality": "High Quality",
-    "budget": "$12,500",
-    "created_at": "2026-09-01T09:00:00Z"
   }
 ]
