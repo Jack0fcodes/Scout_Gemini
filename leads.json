@@ -84,6 +84,18 @@
     "created_at": "2026-11-23T00:00:00Z"
   },
   {
+    "post_id": "artstation-chillhop-music-2d-illustrator",
+    "platform": "ArtStation",
+    "source": "ArtStation Jobs",
+    "author": "Chillhop Music",
+    "title": "2D illustrator / animator for Chillhop Music",
+    "content": "We're looking for a skilled illustrator/animator to create amazing relatable scenes that feel alive, replicating Chillhop Music's current art style. Work-for-hire contract on a project basis. Paid test assignment included.",
+    "url": "https://www.artstation.com/jobs/chillhop-music-2d-illustrator-animator",
+    "quality": "High Quality",
+    "budget": "Paid Contract",
+    "created_at": "2026-11-20T10:00:00Z"
+  },
+  {
     "post_id": "itch.io-2.2.2",
     "platform": "itch.io",
     "source": "Help Wanted or Offered",
@@ -130,6 +142,18 @@
     "quality": "High Quality",
     "budget": "Paid commission",
     "created_at": "2026-11-17T00:00:00Z"
+  },
+  {
+    "post_id": "artstation-onward-star-studios-2d-bg-painter",
+    "platform": "ArtStation",
+    "source": "ArtStation Jobs",
+    "author": "Onward Star Studios",
+    "title": "2D Background Painter & Color Artist",
+    "content": "Onward Star Studios is seeking a 2D Background Painter / Color Artist to work on our upcoming animated project, Seedling. Focus primarily on creating and painting backgrounds and environments for the pilot. Salary is negotiable based on experience.",
+    "url": "https://www.artstation.com/jobs/onward-star-studios-2d-background-painter-color-artist",
+    "quality": "High Quality",
+    "budget": "Negotiable",
+    "created_at": "2026-11-15T14:30:00Z"
   },
   {
     "post_id": "artstation-3d-character-modeler-porkamoto",
@@ -1762,17 +1786,5 @@
     "quality": "High Quality",
     "budget": "Paid",
     "created_at": "2026-09-01T17:00:00Z"
-  },
-  {
-    "post_id": "itchio-mytholite-seeking-artists",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered",
-    "author": "Mytholite",
-    "title": "[Art] Seeking artist(s) for long term collaboration",
-    "content": "Startup indie studio looking for artists for multiple projects (pixel art, classic JRPG style, Fallout 1/2 style, and painterly background art). Pre-revenue, offering post-launch fixed sum, revenue share, or equity.",
-    "url": "https://itch.io/t/6881847/art-seeking-artists-for-long-term-collaboration",
-    "quality": "Medium",
-    "budget": "Revshare / Deferred Fixed Sum",
-    "created_at": "2026-09-01T12:00:00Z"
   }
 ]
