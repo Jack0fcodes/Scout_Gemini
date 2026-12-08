@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "itchio-t-3987211",
+    "platform": "itch.io",
+    "source": "Help Wanted or Offered",
+    "author": "Kaloth",
+    "title": "Seeking Pixel Artist / Animator for MonsterMaster",
+    "content": "Seeking Pixel Artist / Animator for MonsterMaster — 2D game. Paid work + potential revenue share. I'm open to discussing a combination of milestone-based payments and a negotiated percentage of future game revenue. I'd prefer to start with a small paid milestone so we can establish a working relationship, align on the art direction, and make sure we're a good fit.",
+    "url": "https://itch.io/t/3987211/lfs-paid-revshare-pixel-art-monster-master",
+    "quality": "High Quality",
+    "budget": "Milestone-based paid + Rev-share",
+    "created_at": "2026-12-03T00:00:00Z"
+  },
+  {
     "post_id": "itchio-interrealm-20261201",
     "platform": "itch.io",
     "source": "Help Wanted or Offered",
@@ -144,6 +156,18 @@
     "created_at": "2026-11-17T00:00:00Z"
   },
   {
+    "post_id": "itchio-t-3965412",
+    "platform": "itch.io",
+    "source": "Help Wanted or Offered",
+    "author": "Suspended account / Dev Team",
+    "title": "Seeking an environmental pixelartist (top-down)",
+    "content": "Spooky-cozy game all about vampires, werewolves, ghosts, and witches seeks an environment artist to draw top-down pixel art backgrounds (forests, gothic mansions, witch huts, etc.). Please include portfolio, weekly availability, and Discord/Instagram username.",
+    "url": "https://itch.io/t/3965412/art-paid-seeking-an-environmental-pixelartist-top-down",
+    "quality": "High Quality",
+    "budget": "Paid",
+    "created_at": "2026-11-17T00:00:00Z"
+  },
+  {
     "post_id": "artstation-onward-star-studios-2d-bg-painter",
     "platform": "ArtStation",
     "source": "ArtStation Jobs",
@@ -154,6 +178,30 @@
     "quality": "High Quality",
     "budget": "Negotiable",
     "created_at": "2026-11-15T14:30:00Z"
+  },
+  {
+    "post_id": "itchio-t-3958912",
+    "platform": "itch.io",
+    "source": "Help Wanted or Offered",
+    "author": "Linchaon",
+    "title": "2D Artist needed for a card game inspired in a boardgame",
+    "content": "2D Artist needed for a board game-inspired card game (Prototype video included). Looking for a 2D artist to join the project under a revenue share structure (offering 50/50 split).",
+    "url": "https://itch.io/t/3958912/lfs-rev-share-2d-artist-needed-for-a-card-game-inspired-in-a-boardgame-prototype-video-included",
+    "quality": "Medium",
+    "budget": "Rev-Share (50/50 split)",
+    "created_at": "2026-11-15T00:00:00Z"
+  },
+  {
+    "post_id": "kickstarter-wild-sovereign-update-2nd-edition",
+    "platform": "Kickstarter",
+    "source": "Jayme Bales",
+    "author": "Jayme Bales",
+    "title": "Seeking artist for Second Edition Oracle Deck",
+    "content": "I am working on releasing a second edition of The Wild Sovereign Oracle, and I am looking for an artist to lend their hand, style, and personal expression to the imagery. Looking for an artist who can take existing images and render them anew. Please send a message along with a simple sketch or interpretation of one card.",
+    "url": "https://www.kickstarter.com/projects/jaymebales/the-wild-sovereign-oracle-deck/posts/4243120",
+    "quality": "High Quality",
+    "budget": "Paid / Commercial Contract",
+    "created_at": "2026-11-13T00:00:00Z"
   },
   {
     "post_id": "artstation-3d-character-modeler-porkamoto",
@@ -1750,41 +1798,5 @@
     "quality": "High Quality",
     "budget": "Revshare/Paid",
     "created_at": "2026-09-03T11:00:00Z"
-  },
-  {
-    "post_id": "itch.io-PseudoDev-2d-pixel-art",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered",
-    "author": "PseudoDev",
-    "title": "[Gamemaker][Programmer][Designer]Looking for an artist to build 2d pixel art games with",
-    "content": "Looking for a 2D pixel artist to build games with in GameMaker. 'Overall, my biggest struggle has been the ability to create good quality artwork... I really want to build games with a unique art style and with a human touch particularly in pixel art. As far as games that we can develop, I would love to develop an RPG or something strategic.' Contact via thread reply or direct message on itch.io.",
-    "url": "https://itch.io/t/6890866/gamemakerprogrammerdesignerlooking-for-an-artist-to-build-2d-pixel-art-games-with",
-    "quality": "Medium",
-    "budget": "",
-    "created_at": "2026-09-03T00:00:00Z"
-  },
-  {
-    "post_id": "itchio-sqeekmcdohl-furry-jrpg",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered",
-    "author": "Sqeek McDohl",
-    "title": "[Paid] [Art] [Sound Effects] Looking for artist + sound effects furry JRPG",
-    "content": "I'm looking for an artist who would like to draw the title screen for a 3D JRPG adaptation of my TTRPG 'Iron Eagle Strikeforce'. Looking for traditional 1990s paper-style furry art aesthetic. Paid position (~$100). Contact via Discord: 'sqeekmcdohl'.",
-    "url": "https://itch.io/t/6883823/paid-art-sound-effects-looking-for-artist-sound-effects-furry-jrpg",
-    "quality": "High Quality",
-    "budget": "$100",
-    "created_at": "2026-09-02T10:00:00Z"
-  },
-  {
-    "post_id": "itch-3982150",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered",
-    "author": "srummelil",
-    "title": "[Godot][Art][Paid] Seeking artist to collaborate on develop of cohesive asset pack",
-    "content": "I'm building a first-person exploration / story discovery 'toy' set in an endless, slightly-wrong 1975–1995 office building — no enemies, no objectives, no HUD. Backrooms idea, but no horror, no critters. Nothing starts or ends here. I need three things in large variety: office objects (desks, phones, filing cabinets, etc.), tileable wallpaper/wall/floor textures, and a small set of specific 'character' objects built to specific briefs. This is paid, and I'm a solo dev with no fixed deadline — steady work you can pick up alongside other projects.",
-    "url": "https://itch.io/t/3982150/godotartpaid-seeking-artist-to-collaborate-on-develop-of-cohesive-asset-pack",
-    "quality": "High Quality",
-    "budget": "Paid",
-    "created_at": "2026-09-01T17:00:00Z"
   }
 ]
