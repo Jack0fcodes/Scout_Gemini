@@ -144,6 +144,18 @@
     "created_at": "2026-11-18T00:00:00Z"
   },
   {
+    "post_id": "itch.io-3821049",
+    "platform": "itch.io",
+    "source": "Help Wanted or Offered",
+    "author": "Kaloth",
+    "title": "Seeking Pixel Artist / Animator for MonsterMaster — 2D Monster-Collecting RPG",
+    "content": "[PAID + REV SHARE] Seeking Pixel Artist / Animator for MonsterMaster — 2D Monster-Collecting RPG. Looking for a pixel artist and animator for a 2D monster-collecting RPG project to handle creature sprites and animations.",
+    "url": "https://itch.io/t/3821049/lfs-paid-revshare-pixel-art-monster-master",
+    "quality": "Medium",
+    "budget": "Paid + Rev Share",
+    "created_at": "2026-11-18T00:00:00Z"
+  },
+  {
     "post_id": "itchio-seeking-environmental-pixelartist",
     "platform": "itch.io",
     "source": "itch.io Help Wanted",
@@ -1762,41 +1774,5 @@
     "quality": "High Quality",
     "budget": "",
     "created_at": "2026-09-05T00:00:00Z"
-  },
-  {
-    "post_id": "itchio-chromatopsis-revshare-roguelike",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered - itch.io",
-    "author": "Metralleto",
-    "title": "[Artist] [Gamemaker] [RevShare] Looking for programmer to build 2D Roguelike game!",
-    "content": "I'm Metralleto, an Artist and Writer. I'm building a Platformer Roguelike in Gamemaker named Chromatopsis. I plan on selling this game on Steam and am totally open to RevShare whenever it launches. Status: Still looking for someone as of September 2026.",
-    "url": "https://itch.io/t/6893298/artist-gamemaker-revshare-looking-for-programmer-to-build-2d-roguelike-game",
-    "quality": "Medium",
-    "budget": "Revshare",
-    "created_at": "2026-09-04T00:00:00Z"
-  },
-  {
-    "post_id": "itch.io-3935277",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered - itch.io",
-    "author": "PseudoDev",
-    "title": "Looking for an artist to build 2d pixel art games with",
-    "content": "I've been developing games in the Gamemaker 2 engine for about 10 years now. I have developed about 8 games now. Overall, my biggest struggle has been the ability to create good quality artwork. For my more recent project, which have been far larger in scope, I've used store bought assets. However, I really want to build games with a unique art style and with a human touch particularly in pixel art.",
-    "url": "https://itch.io/t/3935277/gamemakerprogrammerdesignerlooking-for-an-artist-to-build-2d-pixel-art-gam",
-    "quality": "High Quality",
-    "budget": "",
-    "created_at": "2026-09-03T12:00:00Z"
-  },
-  {
-    "post_id": "itchio-mytholite-1",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered",
-    "author": "Mytholite",
-    "title": "LFS[Art] Seeking artist(s) for long term collaboration",
-    "content": "We are seeking artist(s) for multiple projects. We are a startup indie studio in need of one or more artists to work with us on multiple projects. One project in particular is close to commercial release.",
-    "url": "https://itch.io/board/3/help-wanted-or-offered",
-    "quality": "High Quality",
-    "budget": "Revshare/Paid",
-    "created_at": "2026-09-03T11:00:00Z"
   }
 ]
