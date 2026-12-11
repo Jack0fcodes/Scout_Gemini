@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "itch-4621941",
+    "platform": "itch.io",
+    "source": "Help Wanted or Offered",
+    "author": "sisterrayray",
+    "title": "Pixel artist wanted for a SNES SimCity-inspired city builder",
+    "content": "Hi everyone, I'm an indie developer working on a playable city builder in Godot. The original SimCity on the SNES is a big inspiration. I'm looking for a pixel artist to help give the city its own visual identity, starting with the buildings players will see most often. The game uses a square grid and an overhead view. I'd like to start with a small paid commission for two houses, a corner shop and a small apartment building.",
+    "url": "https://itch.io/board/10024/help-wanted-or-offered",
+    "quality": "High Quality",
+    "budget": "Paid (small initial commission for starter building set)",
+    "created_at": "2026-12-10T18:00:00Z"
+  },
+  {
     "post_id": "itch.io-4885834",
     "platform": "itch.io",
     "source": "itch.io Community Forums",
@@ -562,18 +574,6 @@
     "quality": "High Quality",
     "budget": "A$200 / fortnight",
     "created_at": "2026-10-31T00:00:00Z"
-  },
-  {
-    "post_id": "itch.io-4315891",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered - itch.io",
-    "author": "WireFrame",
-    "title": "[PAID][ART][HIRING] Painterly dark-fantasy key art for a cult-horror roguelike game",
-    "content": "3-person indie team making a Horror game set in a public sun-worshipping church. Looking for: one main-menu illustration (16:9, min. 3840x2160), painted in LAYERS (background / figure / table / candles & flames separately) for animation. Style: painterly, grimy texture, candlelight, muted bone / rust / dark red palette. No AI.",
-    "url": "https://itch.io/t/7032188/paidarthiringpainterly-dark-fantasy-key-art-for-a-cult-horror-roguelike-gamemain-menu-steam-capsule",
-    "quality": "High Quality",
-    "budget": "$300 - $650",
-    "created_at": "2026-10-30T00:00:00Z"
   },
   {
     "post_id": "itch-eternal-dungeon-revshare-artist",
@@ -1738,41 +1738,5 @@
     "quality": "High Quality",
     "budget": "Paid",
     "created_at": "2026-09-08T12:00:00Z"
-  },
-  {
-    "post_id": "itch.io-t-3912089",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered - itch.io",
-    "author": "kento7979",
-    "title": "[Paid][Art][PVGames][Godot][EN/JP] Looking for an Artist Experienced with PVGames-Style Assets",
-    "content": "English first / 日本語は後半にあります. Hi! I'm a solo indie developer looking for an artist experienced with PVGames-style assets for a Godot fantasy RPG.",
-    "url": "https://itch.io/t/3912089/paidartpvgamesgodotenjp-looking-for-an-artist-experienced-with-pvgames-style-assets-pvgames",
-    "quality": "High Quality",
-    "budget": "Paid (small paid task to start)",
-    "created_at": "2026-09-08T12:00:00Z"
-  },
-  {
-    "post_id": "itchio-850123",
-    "platform": "itch.io",
-    "source": "Spooktober 8th Annual Visual Novel Jam community » Recruitment",
-    "author": "lingonbevrry",
-    "title": "seeking 2d artists for team (we have judge pass!)",
-    "content": "hello, i am seeking more artists for my team! honestly any would help lol. premise: you're the pilot of a planetary exploration mission and unexpectedly crash land when descending into the atmosphere of the planet. you black out after a loose piece of lab equipment hits you, then you wake up to another member of your crew shaking you awake. you and this crew member, an astrobiologist, explore the planet--until you both encounter another copy of the astrobiologist. This game is inspired by SCP exploration logs and various science fiction media such as Dr. Who, Roadside Picnic, and Solaris. Simple minigames/puzzles will be present to advance the story / add extra narrative content. we have a full outline and are working on the script currently. if you're interested please send me a message on discord (isidisplanitia)!",
-    "url": "https://itch.io/t/3932085/seeking-2d-artists-for-team-we-have-judge-pass",
-    "quality": "High Quality",
-    "budget": "",
-    "created_at": "2026-09-08T00:00:00Z"
-  },
-  {
-    "post_id": "itch.io-Miarus-rpg-sim-artist",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered - itch.io",
-    "author": "Miarus",
-    "title": "[Art] [Godot] [Paid] Looking for 2D/3D Artist for RPG/Sim Game",
-    "content": "Hey! Looking for a pixel artist for an indie RPG. I need character sprites and outfits that can mix and match without redrawing from scratch each time. 8-directional movement, core animation states (idle, walk, run, plus a few interaction poses). Combat-specific sprite work and visual effects (hit sparks, slash trails, spell effects). Also looking for 3D terrain artist for greybox terrain and rough town layout in Godot.",
-    "url": "https://itch.io/t/6902454/art-godot-paid-looking-for-2d3d-artist-for-rpgsim-game",
-    "quality": "High Quality",
-    "budget": "",
-    "created_at": "2026-09-06T00:00:00Z"
   }
 ]
