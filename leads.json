@@ -996,18 +996,6 @@
     "created_at": "2026-10-22T00:00:00Z"
   },
   {
-    "post_id": "itchio-eaphram-2d-fantasy-artist",
-    "platform": "itch.io",
-    "source": "eaphram",
-    "author": "RJ (eaphram)",
-    "title": "[PAID] 2D Fantasy Artist Wanted for an Indie Mobile Project",
-    "content": "Independent developer looking to commission original 2D fantasy artwork for an unreleased mobile application. Open to emerging artists.",
-    "url": "https://itch.io/board/10020/help-wanted-or-offered",
-    "quality": "High Quality",
-    "budget": "Paid commission",
-    "created_at": "2026-10-21T00:00:00Z"
-  },
-  {
     "post_id": "itch.io-lfs-card-game",
     "platform": "itch.io",
     "source": "Help Wanted or Offered",
@@ -1317,18 +1305,6 @@
     "url": "https://itch.io/t/4260381/paid-2d-fantasy-artist-wanted-for-an-indie-mobile-project-emerging-artists-welcome",
     "quality": "High Quality",
     "budget": "Paid",
-    "created_at": "2026-10-05T00:00:00Z"
-  },
-  {
-    "post_id": "itchio-t-4178921",
-    "platform": "itch.io",
-    "source": "itch.io Community / Help Wanted or Offered",
-    "author": "eaphram",
-    "title": "2D Fantasy Artist Wanted for an Indie Mobile Project",
-    "content": "Hi! I'm RJ, an independent developer looking to commission original 2D fantasy artwork for an unreleased mobile app (creatures, armor, weapons, treasure chests, item icons). Starting with one small paid commission ($35 per static creature/item illustration flat PNG), with possibility of long-term work.",
-    "url": "https://itch.io/t/4178921/paid-2d-fantasy-artist-wanted-for-an-indie-mobile-project-emerging-artists-welcome",
-    "quality": "High Quality",
-    "budget": "$35 per asset",
     "created_at": "2026-10-05T00:00:00Z"
   },
   {
@@ -1774,29 +1750,5 @@
     "quality": "Medium",
     "budget": "RevShare",
     "created_at": "2026-09-17T10:00:00Z"
-  },
-  {
-    "post_id": "itch-4183618",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered",
-    "author": "jordan-dalby",
-    "title": "[PAID] [2D Art] Looking for artist for 2D stylized game assets",
-    "content": "Hi, I'm looking for a game artist that can create some objects for my game. Specifically, this game is about creating a data center, so most of the art is server racks, cabling, network switches, etcetera. The games perspective is top-down, and I would be looking for roughly 128x128 art, stylized hard-surface. Pay rate is negotiable, ideally fixed-price but open to hourly offers too.",
-    "url": "https://itch.io/t/6951955/paid-2d-art-looking-for-artist-for-2d-stylized-game-assets",
-    "quality": "High Quality",
-    "budget": "Negotiable (fixed-price or hourly)",
-    "created_at": "2026-09-16T12:00:00Z"
-  },
-  {
-    "post_id": "itchio-lfs-2d-stylized-jordan-dalby",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered",
-    "author": "jordan-dalby",
-    "title": "LFS[PAID] [2D Art] Looking for artist for 2D stylized game assets",
-    "content": "Hi, I'm looking for a game artist that can create some objects for my game. Specifically, this game is about creating a...",
-    "url": "https://itch.io/board/10020/help-wanted-or-offered?before=14525625",
-    "quality": "High Quality",
-    "budget": "Paid",
-    "created_at": "2026-09-16T08:00:00Z"
   }
 ]
