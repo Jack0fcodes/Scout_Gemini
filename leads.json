@@ -24,6 +24,42 @@
     "created_at": "2026-12-15T13:52:00Z"
   },
   {
+    "post_id": "artstation-concept-artist-snowprint-studios",
+    "platform": "ArtStation",
+    "source": "ArtStation Jobs",
+    "author": "Snowprint Studios AB",
+    "title": "Concept Artist at Snowprint Studios AB",
+    "content": "Snowprint Studios AB is hiring a Concept Artist to develop original character, creature, and environment concept art and illustrations for mobile and PC game projects. Permanent position based in Stockholm County, Sweden / Remote.",
+    "url": "https://www.artstation.com/jobs/snowprint-studios-concept-artist",
+    "quality": "High Quality",
+    "budget": "",
+    "created_at": "2026-12-14T00:00:00Z"
+  },
+  {
+    "post_id": "artstation-beyblade-tcg-artist-creative-live-games",
+    "platform": "ArtStation",
+    "source": "ArtStation Jobs",
+    "author": "Creative Live Games",
+    "title": "Beyblade Trading Card Game Artist",
+    "content": "Creative Live Games is seeking a remote freelance 2D illustrator/artist for the Beyblade Trading Card Game. Responsibilities include illustrating card artwork, character designs, and card template visuals.",
+    "url": "https://www.artstation.com/jobs/creative-live-games-beyblade-tcg-artist",
+    "quality": "High Quality",
+    "budget": "",
+    "created_at": "2026-12-14T00:00:00Z"
+  },
+  {
+    "post_id": "artstation-lead-character-artist-streamline-studios",
+    "platform": "ArtStation",
+    "source": "ArtStation Jobs",
+    "author": "Streamline Studios",
+    "title": "Lead Character Artist at Streamline Studios",
+    "content": "Streamline Studios is hiring a remote Lead Character Artist for external game development projects. Role involves leading character design pipelines, creating high-quality character assets, and working directly with Art Directors.",
+    "url": "https://www.artstation.com/jobs/streamline-studios-lead-character-artist",
+    "quality": "High Quality",
+    "budget": "",
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
     "post_id": "itch.io-topic-391008",
     "platform": "itch.io",
     "source": "itch.io Help Wanted Board",
@@ -105,6 +141,30 @@
     "url": "https://itch.io/board/10020/help-wanted-or-offered?before=14600364",
     "quality": "Medium",
     "budget": "Revshare",
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "post_id": "workwithindies-blankhouse-keyframes-character-artist",
+    "platform": "Work With Indies",
+    "source": "Work With Indies Job Board",
+    "author": "(BLANK) HOUSE Games",
+    "title": "(BLANK) HOUSE is hiring a Character Artist for visual novel 'Keyframes'",
+    "content": "(BLANK) HOUSE Games is looking for Character Artists for their cozy slice-of-life visual novel, Keyframes! Hired artists will create semi-realistic character illustrations with simple to complex backgrounds using lineart driven and cel shading grading renders for game assets and marketing. Rate: $25 USD per hour. Location: Remote. Apply with portfolio link and required statements by Jan 8, 2027.",
+    "url": "https://www.workwithindies.com/careers/blank-house-character-artist",
+    "quality": "High Quality",
+    "budget": "$25/hr",
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "post_id": "itchio-paid-art-pixel-artist-snes-simcity-inspired",
+    "platform": "itch.io",
+    "source": "Help Wanted or Offered",
+    "author": "sisterrayray",
+    "title": "[Paid] [Art] Pixel artist wanted for a SNES SimCity-inspired city builder",
+    "content": "Indie developer working on a playable city builder in Godot inspired by SNES SimCity. Seeking a pixel artist to create a warm, readable 16-bit style set of building tiles (houses, corner shop, apartment building) with distinct personality. Reply with portfolio link and preferred contact method.",
+    "url": "https://itch.io/t/4371424/paid-art-pixel-artist-wanted-for-a-snes-simcity-inspired-city-builder",
+    "quality": "High Quality",
+    "budget": "Paid commission",
     "created_at": "2026-12-10T00:00:00Z"
   },
   {
@@ -394,6 +454,18 @@
     "quality": "High Quality",
     "budget": "RevShare",
     "created_at": "2026-11-25T00:00:00Z"
+  },
+  {
+    "post_id": "itchio-paid-lead-2d-background-artist-the-girl-who-stayed",
+    "platform": "itch.io",
+    "source": "Help Wanted or Offered",
+    "author": "Blue Rose Studios",
+    "title": "[PAID] Lead 2D Background Artist for The Girl Who Stayed",
+    "content": "Hey! I'm Rose, game director at Blue Rose Studios. We're making 'The Girl Who Stayed', a hand-drawn 2D side-view psychological horror game. Looking for a lead background artist who can paint lived-in, atmospheric home interiors and rooms. $30 per finished background. Apply on topic or via email.",
+    "url": "https://itch.io/t/4337243/paid-lead-2d-background-artist-for-the-girl-who-stayed",
+    "quality": "High Quality",
+    "budget": "$30 per background",
+    "created_at": "2026-11-24T00:00:00Z"
   },
   {
     "post_id": "itchio-intakegames-vn",
@@ -1726,77 +1798,5 @@
     "quality": "High Quality",
     "budget": "Paid",
     "created_at": "2026-09-21T10:00:00Z"
-  },
-  {
-    "post_id": "artstation-2d-game-artist-paw-gaming",
-    "platform": "ArtStation",
-    "source": "PAW GAMING",
-    "author": "PAW GAMING",
-    "title": "2D Game Artist",
-    "content": "PAW Gaming is looking for a talented 2D Game Artist to join our team remotely. Working across full 2D art process from sketching/concepts to polished renders for slot games (characters, symbols, backgrounds, game frames).",
-    "url": "https://www.artstation.com/jobs/029841",
-    "quality": "High Quality",
-    "budget": "$1,500 - $2,600 / month",
-    "created_at": "2026-09-21T00:00:00Z"
-  },
-  {
-    "post_id": "artstation-2d-render-artist-paw-gaming",
-    "platform": "ArtStation",
-    "source": "PAW GAMING",
-    "author": "PAW GAMING",
-    "title": "2D Render Artist",
-    "content": "Seeking a remote 2D Render Artist to turn approved sketches/concepts into clean, polished, production-ready 2D artwork for slot games (characters, symbols, backgrounds, game frames).",
-    "url": "https://www.artstation.com/jobs/029842",
-    "quality": "High Quality",
-    "budget": "$1,200 - $1,800 / month",
-    "created_at": "2026-09-21T00:00:00Z"
-  },
-  {
-    "post_id": "itchio-vn-background-pictures-lyaaaaaaaaaaaaaaa",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered",
-    "author": "Lyaaaaaaaaaaaaaaa",
-    "title": "Looking for an artist to make visual novels background pictures",
-    "content": "Hello, I'm looking for an artist to create background pictures for my game, AIdventure. Need at least 12 background pictures with specific themes (creepy zombie decor, cyberpunk, tavern, medieval fantasy village, prison cell, etc.). Paid job.",
-    "url": "https://itch.io/t/3932821/paidartist-looking-for-an-artist-to-make-visual-novels-background-pictures",
-    "quality": "High Quality",
-    "budget": "",
-    "created_at": "2026-09-21T00:00:00Z"
-  },
-  {
-    "post_id": "itchio-3935000",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered - itch.io",
-    "author": "Soraz28",
-    "title": "Looking for a CG Artist! [Paid!]",
-    "content": "Hello! I recently started creating a game over RPG Maker! I desperately need someone to create my CG art assets. [Paid!]",
-    "url": "https://itch.io/t/6968458/looking-for-a-cg-artist-paid",
-    "quality": "High Quality",
-    "budget": "Paid",
-    "created_at": "2026-09-20T00:00:00Z"
-  },
-  {
-    "post_id": "artstation-2d-illustrator-chase-a-cloud",
-    "platform": "ArtStation",
-    "source": "ArtStation Jobs",
-    "author": "Chase A Cloud",
-    "title": "2D Illustrator for Realistic Painting-Style Project for AAA Game Videos",
-    "content": "We are looking for passionate illustrators that breathe life into scenes with light, texture and strong emotion. Illustrate high-quality, realistic 2D illustrations based on project requirements for AAA game videos.",
-    "url": "https://www.artstation.com/jobs/pY7q",
-    "quality": "High Quality",
-    "budget": "Freelance / Paid",
-    "created_at": "2026-09-20T00:00:00Z"
-  },
-  {
-    "post_id": "artstation-23labs-2d-character",
-    "platform": "ArtStation",
-    "source": "ArtStation Jobs",
-    "author": "23 Labs",
-    "title": "2D Ilustrations Concept Artist",
-    "content": "23 Labs is looking for a 2D character designer to help in the creation of a series of new illustrations. It doesn't matter where you are based, if you are available to work as a freelancer and have a stunning Portfolio we encourage you to apply. Your job will be to first create various concepts from a brief we will provide here. Apply via ArtStation listing.",
-    "url": "https://www.artstation.com/jobs/23-labs-2d-illustrations-concept-artist",
-    "quality": "High Quality",
-    "budget": "Freelance / Paid",
-    "created_at": "2026-09-20T00:00:00Z"
   }
 ]
