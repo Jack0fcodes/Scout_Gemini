@@ -12,18 +12,6 @@
     "created_at": "2026-12-22T12:49:00Z"
   },
   {
-    "post_id": "itch-3987158",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered",
-    "author": "Leni",
-    "title": "[Paid] [Pixel Art] Looking for artist to help with my top-down action roguelite",
-    "content": "Game: An indie top-down survivors-style fantasy roguelite. Bullet hell and bullet heaven in one. Need (test round): Main hero sprite sheet: idle/walk/dash, 4 directions, 32x32. One boss sprite, 64x64. Apply with portfolio link, rate, and availability to lenigoth@gmail.com or reply on topic.",
-    "url": "https://itch.io/t/3987158/paid-pixel-art-looking-for-artist-to-help-with-my-top-down-action-roguelite",
-    "quality": "High Quality",
-    "budget": "Paid",
-    "created_at": "2026-12-20T00:00:00Z"
-  },
-  {
     "post_id": "artstation-federal-road-20261220",
     "platform": "ArtStation",
     "source": "Federal Road",
@@ -264,6 +252,18 @@
     "created_at": "2026-12-10T00:00:00Z"
   },
   {
+    "post_id": "itch.io-speykey-bara",
+    "platform": "itch.io",
+    "source": "speykey / Help Wanted or Offered",
+    "author": "speykey",
+    "title": "Looking for a Bara / Muscular Male Character Artist — Indie Romance Game",
+    "content": "Hi everyone! I'm Speykey, a solo indie developer working on Lovers' Apartment, a small SFW romance game being developed in Godot. I'm looking for an artist who enjoys drawing muscular adult male characters, especially in bara-inspired styles. Looking for one half-body character illustration to start with. Budget: Around $20–40 USD for the initial commission. Contact via Discord: owaiswild or reply with portfolio, rates, and preferred payment method.",
+    "url": "https://itch.io/t/4379374/paid-art-looking-for-a-bara-muscular-male-character-artist-indie-romance-game",
+    "quality": "High Quality",
+    "budget": "$20-$40",
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
     "post_id": "lemmasoft-68712",
     "platform": "Lemma Soft Forums",
     "source": "Recruitment & Services Offered / Paid Work",
@@ -381,6 +381,18 @@
     "url": "https://itch.io/t/7643335/paid-pixel-artist-for-8-cute-creature-mascots-4848-3-boss-portraits-9696",
     "quality": "High Quality",
     "budget": "Paid (Quote requested)",
+    "created_at": "2026-12-06T00:00:00Z"
+  },
+  {
+    "post_id": "itch.io-daniumite-mascots",
+    "platform": "itch.io",
+    "source": "daniumite / Help Wanted or Offered",
+    "author": "daniumite",
+    "title": "Pixel artist for 8 cute creature mascots (48x48) + 3 boss portraits (96x96)",
+    "content": "Solo dev making a roguelite about surviving a weekend on call in a data center. Looking for a 100% hand-made pixel artist (no AI) for 8 cute creature mascots (48x48) + 3 boss portraits (96x96). Start with a paid test piece first (one mascot). Estimated budget: $320 for 8 mascots, $150 for 3 boss portraits, $30 for 64x64 vest overlay. Apply with portfolio, bulk price, timeline, and revision rounds.",
+    "url": "https://itch.io/t/4373432/paid-pixel-artist-for-8-cute-creature-mascots-4848-3-boss-portraits-9696",
+    "quality": "High Quality",
+    "budget": "$500",
     "created_at": "2026-12-06T00:00:00Z"
   },
   {
@@ -1774,17 +1786,5 @@
     "quality": "High Quality",
     "budget": "Paid Contract",
     "created_at": "2026-09-28T00:00:00Z"
-  },
-  {
-    "post_id": "lemmasoft-68160",
-    "platform": "Lemma Soft Forums",
-    "source": "We are offering Paid Work",
-    "author": "GeeSeki",
-    "title": "[OPEN][PAID][18+] Looking for CG Artist (Able to replicate art style)",
-    "content": "Hey everyone. I'm looking for an artist that specializes in character art and CG. This is for my Adult Visual Novel, Sugar Service and your task will be to create nude + clothed CGs of the various game's characters IN the style of Sugar Service. I've provided some examples below of what we expect the final results to look like. If you are of age, and think you are able to achieve the style and quality we're looking for. Please contact me at sugarservicevn@gmail.com with a portfolio of works that are related to this task. Thank you, GeeSeki.",
-    "url": "https://lemmasoft.renai.us/forums/viewtopic.php?t=71233",
-    "quality": "High Quality",
-    "budget": "",
-    "created_at": "2026-09-27T03:20:00Z"
   }
 ]
