@@ -12,6 +12,18 @@
     "created_at": "2026-12-22T12:49:00Z"
   },
   {
+    "post_id": "workwithindies-critical-path-studios-2d-artist-designer",
+    "platform": "Work With Indies",
+    "source": "Critical Path Studios",
+    "author": "Critical Path Studios",
+    "title": "2D Artist / Designer - Adventure/Horror Hybrid Game",
+    "content": "We're looking for a 2D artist to work on an unusual project. The game is an adventure/horror/survival-horror hybrid game that combines elements of PS1 and PS2 horror with real vintage postcards and public-domain artwork... This project is funded to prototype stage, so we're currently looking for this artist to start as soon as possible and commit to working with us full-time for 3 months (Jan-March). You will be paid through a UK business as a contractor through an agreed day-rate with the expectation of as close to 25 days a month as possible during this period.",
+    "url": "https://www.workwithindies.com/careers/critical-path-studios-2d-artist-designer",
+    "quality": "High Quality",
+    "budget": "Contractor Day-Rate",
+    "created_at": "2026-12-21T00:00:00Z"
+  },
+  {
     "post_id": "artstation-federal-road-20261220",
     "platform": "ArtStation",
     "source": "Federal Road",
@@ -621,6 +633,18 @@
     "url": "https://www.artstation.com/jobs/29924",
     "quality": "High Quality",
     "budget": "Fixed-price freelance fee",
+    "created_at": "2026-11-20T00:00:00Z"
+  },
+  {
+    "post_id": "upwork-illustrator-needed-for-playing-card-game-art",
+    "platform": "Upwork",
+    "source": "Upwork Job Postings",
+    "author": "Client",
+    "title": "Illustrator Needed for Playing Card Game Art",
+    "content": "We are seeking hobby illustrators to create stunning artwork for our playing card game and accompanying website. The ideal candidate will have experience in painting traditionally or digitally. Image style: colorful, with detailed background, NO AI USAGE. We need approximately 60 images, including objects, people, animals and spells. We will supply title and descriptions of each image.",
+    "url": "https://www.upwork.com/freelance-jobs/apply/Illustrator-Needed-for-Playing-Card-Game-Art_~0123456789abcdef/",
+    "quality": "High Quality",
+    "budget": "$900.00 Fixed-price",
     "created_at": "2026-11-20T00:00:00Z"
   },
   {
@@ -1762,29 +1786,5 @@
     "quality": "High Quality",
     "budget": "Paid",
     "created_at": "2026-09-28T12:00:00Z"
-  },
-  {
-    "post_id": "itch.io-7",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered",
-    "author": "The Clear Air Turbulence",
-    "title": "Animated Still Needed!",
-    "content": "Hi People, I need somebody to create a still...or slightly animated still (is that even a thing?) for a short movie I'm making.",
-    "url": "https://itch.io/board/10024/2d-art",
-    "quality": "Medium",
-    "budget": "Paid",
-    "created_at": "2026-09-28T00:00:00Z"
-  },
-  {
-    "post_id": "polycount-realistic-character-animators-maya",
-    "platform": "Polycount",
-    "source": "Polycount Forums",
-    "author": "Ana-Maria (VertexBee Studios)",
-    "title": "Realistic Character Animators in Maya - UE5 / MetaHuman",
-    "content": "I'm Ana-Maria, Producer at VertexBee Studios. We're currently looking for 1–2 experienced mid/senior realistic character animators to support us on a paid, fully remote contract for a UE5 game project starting in October 2026. The work focuses on realistic human character animation, strong body mechanics, and believable movement.",
-    "url": "https://polycount.com/discussion/237648/paid-remote-contract-realistic-character-animators-in-maya-ue5-metahuman-oct-2026-feb-2027",
-    "quality": "High Quality",
-    "budget": "Paid Contract",
-    "created_at": "2026-09-28T00:00:00Z"
   }
 ]
