@@ -24,6 +24,18 @@
     "created_at": "2026-12-21T00:00:00Z"
   },
   {
+    "post_id": "workwithindies-first-bite-games-sprite-artist",
+    "platform": "Work With Indies",
+    "source": "First Bite Games",
+    "author": "First Bite Games",
+    "title": "First Bite Games is hiring a Sprite Artist",
+    "content": "First Bite Games is seeking an experienced 2D Sprite Artist to work on 'Killing Boys', a dark comedy supernatural LGBTQ+ visual novel. Remote freelance contract position starting in January 2027. Paid art test required for selected applicants.",
+    "url": "https://www.workwithindies.com/careers/first-bite-games-sprite-artist",
+    "quality": "High Quality",
+    "budget": "Paid contract (Monthly invoice)",
+    "created_at": "2026-12-21T00:00:00Z"
+  },
+  {
     "post_id": "artstation-federal-road-20261220",
     "platform": "ArtStation",
     "source": "Federal Road",
@@ -70,6 +82,18 @@
     "quality": "Medium",
     "budget": "$50-$100/month",
     "created_at": "2026-12-19T02:40:00Z"
+  },
+  {
+    "post_id": "workwithindies-snowman-senior-environment-artist",
+    "platform": "Work With Indies",
+    "source": "Snowman",
+    "author": "Snowman",
+    "title": "Snowman is hiring a Senior Environment Artist",
+    "content": "Snowman is seeking a Senior Environment Artist to create stylized environments, props, and NPR assets in Unity/Maya/Photoshop for an unannounced game. Full-time contract position based out of Toronto / hybrid remote.",
+    "url": "https://www.workwithindies.com/careers/snowman-senior-environment-artist",
+    "quality": "High Quality",
+    "budget": "Full-time Contract Pay",
+    "created_at": "2026-12-19T00:00:00Z"
   },
   {
     "post_id": "itchio-4442654",
@@ -153,6 +177,18 @@
     "url": "https://itch.io/t/7710065/revshare-looking-for-a-2d-artist-scene-cgs-dynamic-poses-for-a-psychological-horror-visual-novel-playable-build-ready",
     "quality": "High Quality",
     "budget": "RevShare",
+    "created_at": "2026-12-12T00:00:00Z"
+  },
+  {
+    "post_id": "artstation-character-background-artist",
+    "platform": "ArtStation",
+    "source": "ArtStation Jobs",
+    "author": "Unannounced Narrative Game Studio",
+    "title": "Character & Background Artist - Narrative Video Game",
+    "content": "Looking for a versatile 2D Character & Background Artist for an unannounced narrative-driven video game featuring a painterly watercolor and ink animated film visual aesthetic. Fully remote contract.",
+    "url": "https://www.artstation.com/jobs/oVye",
+    "quality": "High Quality",
+    "budget": "$6,000 USD / month",
     "created_at": "2026-12-12T00:00:00Z"
   },
   {
@@ -537,6 +573,18 @@
     "url": "https://devforum.roblox.com/t/hiring-roblox-thumbnail-marketing-artist-cinnamon-software/5006480",
     "quality": "High Quality",
     "budget": "Paid (USD)",
+    "created_at": "2026-11-27T00:00:00Z"
+  },
+  {
+    "post_id": "workwithindies-papercraft-games-2d-artist",
+    "platform": "Work With Indies",
+    "source": "Papercraft Games",
+    "author": "Papercraft Games",
+    "title": "Papercraft Games is hiring a 2D Artist",
+    "content": "Papercraft Games is seeking a 2D Artist with an animation/illustration background to conceptualize visual style, draw character illustrations for cards/menus, and animate miniatures for a monster battle game. Contact via email with portfolio.",
+    "url": "https://www.workwithindies.com/careers/papercraft-games-2d-artist",
+    "quality": "High Quality",
+    "budget": "$3,500 - $5,000",
     "created_at": "2026-11-27T00:00:00Z"
   },
   {
@@ -1750,41 +1798,5 @@
     "quality": "High Quality",
     "budget": "",
     "created_at": "2026-09-30T00:00:00Z"
-  },
-  {
-    "post_id": "itchio-horror-card-game",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered",
-    "author": "brendanmayer",
-    "title": "[Art] looking to commission artist for a horror card game",
-    "content": "Small studio looking for a freelance 2D artist to create roughly 10 card sprites (and small sprite sheets) for a horror card game, with ongoing work as development continues. Contact via Discord: dasuffix or Email: brendan@throughputdev.org.",
-    "url": "https://itch.io/t/7026421/art-looking-to-commission-artist-for-a-horror-card-game",
-    "quality": "High Quality",
-    "budget": "Paid commission",
-    "created_at": "2026-09-29T00:00:00Z"
-  },
-  {
-    "post_id": "twine-childrens-storybook-illustrator-2026",
-    "platform": "Twine",
-    "source": "Twine / EC Grow",
-    "author": "Children's Book Author",
-    "title": "Remote Storybook Illustrator for Children's Book",
-    "content": "A leading freelance marketplace is looking for an illustrator to create original artwork for a children's book. The role involves developing illustrations for each page, collaborating with the author, and designing layouts that enhance the reading experience.",
-    "url": "https://ecgrow.com/wp-job/job/remote-storybook-illustrator-20-children-s-book-at-twine-united-states-STRiVTlTZmdJd05Sc1BYejR1WU0zNEZYN1E9PQ==",
-    "quality": "High Quality",
-    "budget": "",
-    "created_at": "2026-09-29T00:00:00Z"
-  },
-  {
-    "post_id": "artstation-senior-illustration-japanese",
-    "platform": "ArtStation",
-    "source": "ArtStation Jobs",
-    "author": "ArtStation Client",
-    "title": "Senior Illustration Artist - Japanese Style Art (No AI)",
-    "content": "We are looking for an artist that can draw Japanese style art without the use of AI. This will be a series of commissions. Please send me your related work.",
-    "url": "https://www.artstation.com/jobs/wYoX",
-    "quality": "High Quality",
-    "budget": "Paid",
-    "created_at": "2026-09-28T12:00:00Z"
   }
 ]
