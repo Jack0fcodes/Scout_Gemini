@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "itch.io-124",
+    "platform": "itch.io",
+    "source": "Help Wanted or Offered Forum",
+    "author": "ExiliadosVTuber",
+    "title": "2D Artist Wanted – Kinetic Visual Novel (Revenue Share Collaboration)",
+    "content": "Looking for a 2D artist to collaborate on a Kinetic Visual Novel project under a revenue share arrangement.",
+    "url": "https://itch.io/t/7880758/2d-artist-wanted-kinetic-visual-novel-revenue-share-collaboration",
+    "quality": "Medium",
+    "budget": "Revenue Share",
+    "created_at": "2026-12-23T00:00:00Z"
+  },
+  {
     "post_id": "lemma-soft-71715",
     "platform": "Lemma Soft Forums",
     "source": "NinjaTeam",
@@ -10,6 +22,18 @@
     "quality": "High Quality",
     "budget": "",
     "created_at": "2026-12-22T12:49:00Z"
+  },
+  {
+    "post_id": "itch.io-116",
+    "platform": "itch.io",
+    "source": "Help Wanted or Offered Forum",
+    "author": "Leni",
+    "title": "[Paid] [Pixel Art] Looking for artist to help with my top-down action roguelite",
+    "content": "I've updated the post with more specific reqs. Send me a quote via email soon if interested. Already reviewing various submissions.",
+    "url": "https://itch.io/post/18346697",
+    "quality": "High Quality",
+    "budget": "Paid",
+    "created_at": "2026-12-22T00:00:00Z"
   },
   {
     "post_id": "workwithindies-critical-path-studios-2d-artist-designer",
@@ -93,6 +117,18 @@
     "url": "https://www.workwithindies.com/careers/snowman-senior-environment-artist",
     "quality": "High Quality",
     "budget": "Full-time Contract Pay",
+    "created_at": "2026-12-19T00:00:00Z"
+  },
+  {
+    "post_id": "itch.io-112",
+    "platform": "itch.io",
+    "source": "Help Wanted or Offered Forum",
+    "author": "ExtraWildGames",
+    "title": "[REVSHARE] LOOKING FOR ARTIST",
+    "content": "Looking for someone who has experience drawing mechanical entities such as Robots, brutalist architecture and devices. References include Giant Robot/Mecha Anime, Brutalism, Neo Futurism, Early 90's minimalist Wireframe 3d Art, Abstract Analog Visuals.",
+    "url": "https://itch.io/t/7680399/revshare-looking-for-artist",
+    "quality": "Medium",
+    "budget": "Revenue Share",
     "created_at": "2026-12-19T00:00:00Z"
   },
   {
@@ -405,6 +441,18 @@
     "url": "https://www.artstation.com/jobs/29995",
     "quality": "High Quality",
     "budget": "",
+    "created_at": "2026-12-08T00:00:00Z"
+  },
+  {
+    "post_id": "itch.io-211",
+    "platform": "itch.io",
+    "source": "Help Wanted or Offered Forum",
+    "author": "itch.io Client",
+    "title": "[HELP WANTED-PAID][ART][Fantasy] Looking for artist",
+    "content": "I'm currently working on an IF and I am looking for an artist to draw a background for my IF as well as sketch artwork reflecting my fantasy setting. Payment can be sent via paypal.",
+    "url": "https://itch.io/t/7664848/help-wanted-paidartfantasy",
+    "quality": "High Quality",
+    "budget": "Paid (PayPal)",
     "created_at": "2026-12-08T00:00:00Z"
   },
   {
@@ -1748,54 +1796,6 @@
     "content": "Looking for an enthusiastic artist specifically for a pixel-art game cover. Contact via Discord: brandon_c0569.",
     "url": "https://itch.io/t/7028818/im-looking-for-an-enthusiastic-artist",
     "quality": "Medium",
-    "budget": "",
-    "created_at": "2026-09-30T00:00:00Z"
-  },
-  {
-    "post_id": "itch.io-AntonioSimonetti-FORWARD",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered - itch.io",
-    "author": "AntonioSimonetti",
-    "title": "Looking for a pixel art character artist / FORWARD (steampunk TRPG)",
-    "content": "Hi! We're a small three-person team working on FORWARD, a TRPG with a steampunk setting. Battles take place on a 3D isometric board where the characters are 2D pixel art sprites. It plays like a classic grid tactics game with some twist to it. We're looking for a pixel artist to create our character sprites (about 9-10 characters). Paid work, one milestone per character. You can reply on itch.io or contact by DM or email: antoniosimonettiantonio@gmail.com.",
-    "url": "https://itch.io/t/7028844/paid-looking-for-a-pixel-art-character-artist-forward-steampunk-trpg",
-    "quality": "High Quality",
-    "budget": "",
-    "created_at": "2026-09-30T00:00:00Z"
-  },
-  {
-    "post_id": "polycount-3d-environment-artist-hand-painted",
-    "platform": "Polycount",
-    "source": "Polycount Forums",
-    "author": "Polycount User",
-    "title": "3D Environment Artist Needed (Hand Painted)",
-    "content": "We're looking for an experienced environment artist (remote freelance), who can build entire environments in Unity. There will be some existing and Unity Store assets, along with the requirement to create new 3D assets too.",
-    "url": "https://polycount.com/discussion/237658/paid-work-3d-environment-artist-needed-hand-painted",
-    "quality": "High Quality",
-    "budget": "Paid",
-    "created_at": "2026-09-30T00:00:00Z"
-  },
-  {
-    "post_id": "polycount-lead-artist-character-animator-ue",
-    "platform": "Polycount",
-    "source": "Polycount Forums",
-    "author": "Polycount User",
-    "title": "Lead Artist / Character Animator - Unreal Engine",
-    "content": "We are looking for a talented, hands-on Lead Artist / Character Animator to join a small, family-sized independent team developing an original 3D action-adventure game currently in active production.",
-    "url": "https://polycount.com/discussion/237656/paid-remote-lead-artist-character-animator-unreal-engine-3d-action-adventure",
-    "quality": "High Quality",
-    "budget": "Paid",
-    "created_at": "2026-09-30T00:00:00Z"
-  },
-  {
-    "post_id": "itch-darkfantasykeyart",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered",
-    "author": "WireFrame",
-    "title": "Painterly dark-fantasy key art for a cult-horror roguelike game(main menu + Steam capsule)",
-    "content": "We're a 3-person indie team making a Horror game set in a public sun-worshipping church. Looking for: one main-menu illustration with grimy candlelit atmosphere delivered in separate layers for animation. Reply on itch.io or reach via Discord.",
-    "url": "https://itch.io/t/3932824/paidarthiringpainterly-dark-fantasy-key-art-for-a-cult-horror-roguelike-gamemain-menu-steam-capsule",
-    "quality": "High Quality",
     "budget": "",
     "created_at": "2026-09-30T00:00:00Z"
   }
