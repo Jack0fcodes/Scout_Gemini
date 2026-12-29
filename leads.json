@@ -72,6 +72,18 @@
     "created_at": "2026-12-20T00:00:00Z"
   },
   {
+    "post_id": "itchio-t-2d-pixel-art-top-down-action-roguelite",
+    "platform": "itch.io",
+    "source": "Help Wanted or Offered",
+    "author": "Leni",
+    "title": "Looking for a 2D Pixel Artist to help with a top-down action",
+    "content": "Looking for a 2D Pixel Artist to help with a top-down action roguelite fantasy game. Flexible with pricing and budget-friendly.",
+    "url": "https://itch.io/t/4412952/paid-pixel-art-looking-for-artist-to-help-with-my-top-down-action-roguelite",
+    "quality": "High Quality",
+    "budget": "",
+    "created_at": "2026-12-20T00:00:00Z"
+  },
+  {
     "post_id": "lemmasoft-68832",
     "platform": "Lemma Soft Forums",
     "source": "Recruitment & Services Offered / Paid Work",
@@ -588,6 +600,18 @@
     "created_at": "2026-12-01T00:00:00Z"
   },
   {
+    "post_id": "artstation-bey-blade-tcg-artist",
+    "platform": "ArtStation",
+    "source": "Jobs",
+    "author": "Creative Live Games",
+    "title": "Looking for illustrators capable of creating painterly anime",
+    "content": "Looking for illustrators capable of creating painterly anime-style artwork for Trading Card Games (TCGs) / Beyblade TCG.",
+    "url": "https://www.artstation.com/jobs/6347y",
+    "quality": "High Quality",
+    "budget": "",
+    "created_at": "2026-12-01T00:00:00Z"
+  },
+  {
     "post_id": "ArtStation-Job-29966",
     "platform": "ArtStation",
     "source": "Onward Star Studios",
@@ -813,6 +837,18 @@
     "url": "https://polycount.com/discussion/236578/paid-remote-3d-character-artist-for-a-player-customizable-character-system-milestone-1-at-40-hr",
     "quality": "High Quality",
     "budget": "$6,000 total ($40/hr)",
+    "created_at": "2026-11-18T00:00:00Z"
+  },
+  {
+    "post_id": "polycount-3d-character-artist-player-customizable",
+    "platform": "polycount",
+    "source": "Freelance Job Postings",
+    "author": "_damon_",
+    "title": "Looking for a 3D Character Artist for a Player-Customizable ",
+    "content": "Looking for a 3D Character Artist for a Player-Customizable Character System. Paid test: $40/hr, capped at 25 hours ($1,000). Milestone 1 total around $6,000. Apply via itsmeboky@aetherianstudios.com",
+    "url": "https://polycount.com/discussion/236111/paid-remote-3d-character-artist-for-a-player-customizable-character-system-milestone-1-at-40-hr",
+    "quality": "High Quality",
+    "budget": "$6000",
     "created_at": "2026-11-18T00:00:00Z"
   },
   {
@@ -1750,53 +1786,5 @@
     "quality": "High Quality",
     "budget": "",
     "created_at": "2026-10-02T00:00:00Z"
-  },
-  {
-    "post_id": "itch.io-theravia-creature-designer",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered",
-    "author": "Theravia Developer",
-    "title": "Monster Collector - 2D Creature Concept Artist",
-    "content": "Developing an indie monster-collector game called Theravia: The First Step. I'm looking for a 2D creature concept artist / creature designer interested in helping define the visual identity of the creatures, called Thera. Start with one creature as a test (paid commission): silhouette exploration, head/face variations, proportions and anatomy, final creature concept.",
-    "url": "https://itch.io/t/7039392/monster-collector",
-    "quality": "High Quality",
-    "budget": "",
-    "created_at": "2026-10-01T15:00:00Z"
-  },
-  {
-    "post_id": "upwork-illustrator-sticker-pack-2026",
-    "platform": "Upwork",
-    "source": "Upwork Job Board",
-    "author": "E-commerce Business Client",
-    "title": "Looking for an illustrator for doodle/vintage sticker packs",
-    "content": "Looking for an illustrator to work with me full time for my business. You will be creating clip art items in a doodle, vintage style. Each sticker pack will have 15 unique items provided as individual PNG files and arranged in a 4x7 sheet.",
-    "url": "https://www.upwork.com/freelance-jobs/apply/Looking-for-illustrator_~022105572534577400646/",
-    "quality": "Medium",
-    "budget": "$20",
-    "created_at": "2026-10-01T00:00:00Z"
-  },
-  {
-    "post_id": "upwork-211",
-    "platform": "Upwork",
-    "source": "Upwork Client Job Board",
-    "author": "Client",
-    "title": "Illustrator Wanted for 2D Script-Based Series",
-    "content": "I'm looking to hire a detail-oriented illustrator who can create simple, clean, and minimal illustrations based on long-form video scripts (10–15 minutes of video narrated content). Each script will require anywhere from 120 to 200 illustrations... Payment: You'll be paid $10 for every 50 illustrations delivered.",
-    "url": "https://www.upwork.com/freelance-jobs/apply/Illustrator-Wanted-for-Script-Based-Series-225-250-Simple-Drawings-per-Script_~022105328101436498976/",
-    "quality": "Medium",
-    "budget": "$10 per 50 illustrations",
-    "created_at": "2026-09-30T00:00:00Z"
-  },
-  {
-    "post_id": "itchio-224",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered Forum",
-    "author": "Game Developer",
-    "title": "Pixel art cover for game",
-    "content": "Looking for an enthusiastic artist specifically for a pixel-art game cover. Contact via Discord: brandon_c0569.",
-    "url": "https://itch.io/t/7028818/im-looking-for-an-enthusiastic-artist",
-    "quality": "Medium",
-    "budget": "",
-    "created_at": "2026-09-30T00:00:00Z"
   }
 ]
