@@ -168,6 +168,18 @@
     "created_at": "2026-12-15T13:52:00Z"
   },
   {
+    "post_id": "artstation-freelance-fantasy-artist",
+    "platform": "ArtStation",
+    "source": "ArtStation Jobs",
+    "author": "Clicky Games / Project Lead",
+    "title": "Freelance Fantasy Artist",
+    "content": "We are seeking talented freelance illustrators to create one-off fantasy artworks similar to what you'd find in TCG art or simple general fantasy illustrations. Each artist will be tasked with creating a single detailed illustration, with possibility of additional scenes based on quality. Rates are negotiable based on experience.",
+    "url": "https://www.artstation.com/jobs/7D8p",
+    "quality": "High Quality",
+    "budget": "Negotiable per artwork",
+    "created_at": "2026-12-15T00:00:00Z"
+  },
+  {
     "post_id": "artstation-concept-artist-snowprint-studios",
     "platform": "ArtStation",
     "source": "ArtStation Jobs",
@@ -612,6 +624,18 @@
     "created_at": "2026-12-01T00:00:00Z"
   },
   {
+    "post_id": "artstation-23labs-2d-concept",
+    "platform": "ArtStation",
+    "source": "ArtStation Jobs",
+    "author": "23 Labs",
+    "title": "2D Ilustrations Concept Artist",
+    "content": "23 Labs is looking for a 2D character designer to help in the creation of a series of new illustrations. Available to work as a freelancer. Your job will be to first create various concepts from a brief we will provide. If satisfied, plenty of additional work going forward.",
+    "url": "https://www.artstation.com/jobs/6qM9",
+    "quality": "High Quality",
+    "budget": "Paid Contract",
+    "created_at": "2026-12-01T00:00:00Z"
+  },
+  {
     "post_id": "ArtStation-Job-29966",
     "platform": "ArtStation",
     "source": "Onward Star Studios",
@@ -844,7 +868,7 @@
     "platform": "polycount",
     "source": "Freelance Job Postings",
     "author": "_damon_",
-    "title": "Looking for a 3D Character Artist for a Player-Customizable ",
+    "title": "Looking for a 3D Character Artist for a Player-Customizable",
     "content": "Looking for a 3D Character Artist for a Player-Customizable Character System. Paid test: $40/hr, capped at 25 hours ($1,000). Milestone 1 total around $6,000. Apply via itsmeboky@aetherianstudios.com",
     "url": "https://polycount.com/discussion/236111/paid-remote-3d-character-artist-for-a-player-customizable-character-system-milestone-1-at-40-hr",
     "quality": "High Quality",
@@ -1750,41 +1774,5 @@
     "quality": "High Quality",
     "budget": "$1000",
     "created_at": "2026-10-03T00:00:00Z"
-  },
-  {
-    "post_id": "itchio-mundus-3d-voxel",
-    "platform": "itch.io",
-    "source": "itch.io Help Wanted Forum",
-    "author": "MUNDUS Development Team",
-    "title": "[RevShare] MUNDUS — Seeking 3D Voxel / Low-Poly Artist",
-    "content": "We are looking for an artist who loves retro-tactile aesthetics, industrial grit, and chunky low-poly geometry to craft modular assets for our Vertical Slice. Key deliverables: Modular timber mine support frames, scaffolding building-site pieces, gritty wasteland & frontier machinery, wearable diegetic items.",
-    "url": "https://itch.io/t/7041087/revshare-mundus-seeking-3d-voxel-low-poly-artist-for-systemic-survival-immersive-sim",
-    "quality": "Medium",
-    "budget": "Revenue Share",
-    "created_at": "2026-10-02T14:20:00Z"
-  },
-  {
-    "post_id": "workwithindies-tako-boy-studios-pixel-artist",
-    "platform": "Work With Indies",
-    "source": "Work With Indies",
-    "author": "Tako Boy Studios",
-    "title": "Tako Boy Studios is hiring a Pixel Artist (Characters & Animation)",
-    "content": "An indie studio is looking for a part-time pixel artist to draw and animate the characters in a pixel art action game.",
-    "url": "https://www.workwithindies.com/careers/tako-boy-studios-pixel-artist-characters-animation",
-    "quality": "High Quality",
-    "budget": "",
-    "created_at": "2026-10-02T00:00:00Z"
-  },
-  {
-    "post_id": "workwithindies-seedbound-environment-concept-artist",
-    "platform": "Work With Indies",
-    "source": "Work With Indies",
-    "author": "Seedbound",
-    "title": "Seedbound is hiring an Environment Concept Artist",
-    "content": "Looking to invest in a concept artist that is excited about creating environment concepts for Seedbound's stylized low-to-mid poly world. Concepts will be handed off to a 3D modeler.",
-    "url": "https://www.workwithindies.com/careers/seedbound-environment-concept-artist",
-    "quality": "High Quality",
-    "budget": "",
-    "created_at": "2026-10-02T00:00:00Z"
   }
 ]
