@@ -180,6 +180,18 @@
     "created_at": "2026-12-15T00:00:00Z"
   },
   {
+    "post_id": "ArtStation-froastrok-env-artist",
+    "platform": "ArtStation",
+    "source": "Froströk",
+    "author": "Froströk",
+    "title": "Freelance Environment Concept Artist",
+    "content": "We are looking for a freelance environment concept artist to help shape the look and atmosphere of a few key regions in our game world. Painterly and cinematic art direction leaning into dark fantasy. Commercial rights included in per-piece fee ($1,500–$2,500 range per piece depending on complexity). Delivered by end of July 2026.",
+    "url": "https://www.artstation.com/jobs/7e9Y",
+    "quality": "High Quality",
+    "budget": "$1,500 - $2,500 per piece",
+    "created_at": "2026-12-15T00:00:00Z"
+  },
+  {
     "post_id": "artstation-concept-artist-snowprint-studios",
     "platform": "ArtStation",
     "source": "ArtStation Jobs",
@@ -372,6 +384,18 @@
     "created_at": "2026-12-10T00:00:00Z"
   },
   {
+    "post_id": "ArtStation-3d-character-plush-sculptor",
+    "platform": "ArtStation",
+    "source": "Feely Fins Inc.",
+    "author": "Feely Fins Inc.",
+    "title": "3D Character Sculptor Needed – Children's Book Character to Plush Toy Prototype",
+    "content": "Feely Fins Inc. is a newly formed children's brand launching its first character line. We need an experienced character sculptor/3D artist to translate our 2D children's book illustrations into a production-ready 3D model for plush manufacturing. Remote freelance position.",
+    "url": "https://www.artstation.com/jobs/8WnB",
+    "quality": "High Quality",
+    "budget": "",
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
     "post_id": "lemmasoft-68712",
     "platform": "Lemma Soft Forums",
     "source": "Recruitment & Services Offered / Paid Work",
@@ -480,18 +504,6 @@
     "created_at": "2026-12-08T00:00:00Z"
   },
   {
-    "post_id": "ArtStation-Job-29990",
-    "platform": "ArtStation",
-    "source": "Fantasy Project Lead",
-    "author": "Project Lead",
-    "title": "Freelance Fantasy Artist",
-    "content": "Each artist will be tasked with creating a single detailed illustration, with the possibility of additional scenes included in the contract based on the quality and fit of their work. Artists will be given a detailed description or reference image for each character/scene/artwork.",
-    "url": "https://www.artstation.com/jobs/29990",
-    "quality": "High Quality",
-    "budget": "Contract / Per Illustration",
-    "created_at": "2026-12-07T00:00:00Z"
-  },
-  {
     "post_id": "itch.io-4363842",
     "platform": "itch.io",
     "source": "Help Wanted or Offered",
@@ -525,6 +537,18 @@
     "url": "https://itch.io/t/4881205/help-wanted-paid-2d-map-looking-for-a-2d-level-designer-for-dark-cosmic-roguelite-survivor-voidborne",
     "quality": "High Quality",
     "budget": "$75 - $100 per map",
+    "created_at": "2026-12-05T00:00:00Z"
+  },
+  {
+    "post_id": "ArtStation-not-doppler-2d-artist",
+    "platform": "ArtStation",
+    "source": "Not Doppler",
+    "author": "Not Doppler",
+    "title": "2D Artist - Vehicle and Weapon Artist",
+    "content": "Global Remote Contractor role for a 2D Artist to produce high-quality hard-surface assets (vehicles, weapons, props) using clean line-art and semi-realistic painting art styles. Apply by emailing jobs@notdoppler.com with portfolio.",
+    "url": "https://www.artstation.com/jobs/6q3b",
+    "quality": "High Quality",
+    "budget": "",
     "created_at": "2026-12-05T00:00:00Z"
   },
   {
@@ -633,6 +657,18 @@
     "url": "https://www.artstation.com/jobs/6qM9",
     "quality": "High Quality",
     "budget": "Paid Contract",
+    "created_at": "2026-12-01T00:00:00Z"
+  },
+  {
+    "post_id": "itchio-dark-moody-env-artist",
+    "platform": "itch.io",
+    "source": "Help Wanted or Offered",
+    "author": "Indie Game Studio",
+    "title": "[PAID] 2D Environment Artist / Illustrator – Indie Game",
+    "content": "The project has an existing playable prototype and is moving into a larger art production phase. We are looking for an artist available to begin work soon who is comfortable creating detailed, atmospheric 2D artwork for a dark, moody setting.",
+    "url": "https://itch.io/t/3932821/paid-2d-environment-artist-illustrator-indie-game",
+    "quality": "High Quality",
+    "budget": "Paid",
     "created_at": "2026-12-01T00:00:00Z"
   },
   {
@@ -1762,17 +1798,5 @@
     "quality": "High Quality",
     "budget": "",
     "created_at": "2026-10-04T14:00:00Z"
-  },
-  {
-    "post_id": "polycount-ue5-environment-artist-stylized-forest",
-    "platform": "Polycount",
-    "source": "Polycount Forums",
-    "author": "clinicnobel",
-    "title": "UE5 Environment Artist – Existing 8-Zone Stylized Forest Demo",
-    "content": "We are looking for an experienced Unreal Engine 5 Environment / Level Artist to complete the Environment Art for an existing stylized mobile game project... Fixed total budget: USD 1,000. Payment structure: USD 500 after delivery of first 4 completed zones; USD 500 after delivery of remaining 4. Contact: info.clinicnobel@gmail.com.",
-    "url": "https://polycount.com/discussion/237667/paid-remote-ue5-environment-artist-existing-8-zone-stylized-forest-demo",
-    "quality": "High Quality",
-    "budget": "$1000",
-    "created_at": "2026-10-03T00:00:00Z"
   }
 ]
