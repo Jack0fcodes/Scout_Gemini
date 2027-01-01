@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "newgrounds-jrpg-pixelart",
+    "platform": "Newgrounds",
+    "source": "Forums / Collaboration",
+    "author": "Newgrounds User",
+    "title": "Looking for an artist for a pixel-art JRPG",
+    "content": "Indie developer looking for a pixel artist (junior to mid-level) for a JRPG project. Style reference is inspired by Will: A Wonderful World and Undertale. Will handle coding and music, seeking artistic partner to design characters and visual assets. Contact via profile/PM.",
+    "url": "https://www.newgrounds.com/bbs/topic/1565786",
+    "quality": "Medium",
+    "budget": "",
+    "created_at": "2026-12-29T00:00:00Z"
+  },
+  {
     "post_id": "itch.io-124",
     "platform": "itch.io",
     "source": "Help Wanted or Offered Forum",
@@ -225,6 +237,18 @@
     "url": "https://www.artstation.com/jobs/streamline-studios-lead-character-artist",
     "quality": "High Quality",
     "budget": "",
+    "created_at": "2026-12-13T00:00:00Z"
+  },
+  {
+    "post_id": "itchio-sisterrayray-simcity",
+    "platform": "itch.io",
+    "source": "Help Wanted or Offered",
+    "author": "sisterrayray",
+    "title": "[Paid] [Art] Pixel artist wanted for a SNES SimCity-inspired city builder",
+    "content": "Indie developer working on a playable city builder project in Godot inspired by SNES SimCity. Seeking a paid freelance pixel artist to help design and create tileable city building visual assets.",
+    "url": "https://itch.io/board/10020/help-wanted-or-offered?before=14602701",
+    "quality": "High Quality",
+    "budget": "Paid",
     "created_at": "2026-12-13T00:00:00Z"
   },
   {
@@ -1774,29 +1798,5 @@
     "quality": "High Quality",
     "budget": "",
     "created_at": "2026-10-05T00:00:00Z"
-  },
-  {
-    "post_id": "itchio-2d-fantasy-artist-wanted-eaphram",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered - itch.io",
-    "author": "eaphram",
-    "title": "2D Fantasy Artist Wanted for an Indie Mobile Project — Emerging Artists Welcome",
-    "content": "Hi! I'm RJ, an independent developer looking to commission original 2D fantasy artwork for an unreleased mobile app.",
-    "url": "https://itch.io/t/4260381/paid-2d-fantasy-artist-wanted-for-an-indie-mobile-project-emerging-artists-welcome",
-    "quality": "High Quality",
-    "budget": "Paid",
-    "created_at": "2026-10-05T00:00:00Z"
-  },
-  {
-    "post_id": "itch.io-hockey-players-3d",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered",
-    "author": "",
-    "title": "[PAID][LFP][3D Artist] Looking to improve or create a new set of 3D models of Hockey Players/Goalies and equipment",
-    "content": "Looking to improve or create a new set of 3D models of Hockey Players/Goalies and equipment including rigging, textures, and poses. I'm working on a Unity based indie hockey game. I'm doing this independently, in my spare time, first game ever, but it's already in a really decent playability state.",
-    "url": "https://itch.io/t/7056237/paidlfp3d-artist-looking-to-improve-or-create-a-new-set-of-3d-models-of-hockey-playersgoalies-and-equipment-including-rigging-textures-and-poses",
-    "quality": "High Quality",
-    "budget": "",
-    "created_at": "2026-10-04T14:00:00Z"
   }
 ]
