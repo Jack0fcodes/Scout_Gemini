@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "itch-draw-me-in-too-anime-artist",
+    "platform": "itch.io",
+    "source": "Help Wanted or Offered",
+    "author": "Yomonishi",
+    "title": "[RevShare] Looking for anime artist for psychological horror visual novel",
+    "content": "Solo indie developer working on 'Draw Me In Too!', a psychological horror VN, looking for an anime artist and long-term creative partner. Rev-share arrangement starting with a small milestone involving a single character. Contact via thread on itch.io.",
+    "url": "https://itch.io/t/8075001/revshare-looking-for-an-anime-artist-and-long-term-creative-partner-for-my-psychological-horror-visual-novel-draw-me-in-too",
+    "quality": "Medium",
+    "budget": "RevShare",
+    "created_at": "2026-12-31T00:00:00Z"
+  },
+  {
     "post_id": "newgrounds-jrpg-pixelart",
     "platform": "Newgrounds",
     "source": "Forums / Collaboration",
@@ -9,6 +21,18 @@
     "url": "https://www.newgrounds.com/bbs/topic/1565786",
     "quality": "Medium",
     "budget": "",
+    "created_at": "2026-12-29T00:00:00Z"
+  },
+  {
+    "post_id": "itch-4436859-2d-mmo-sandbox",
+    "platform": "itch.io",
+    "source": "Help Wanted or Offered",
+    "author": "Ahmzy",
+    "title": "[Paid] Looking for artist for 2D MMO Sandbox",
+    "content": "Hi, I am making a 2D Sandbox MMO similar to Growtopia and Pixel Worlds. I am looking to hire an actual artist for block and background tiles (32x32 grid), item icons, character sprites, and clothing. Budget: $2–$3 per tile. To start: A paid batch of around 12 tiles, with more work to follow. Reply on itch thread with portfolio and rates.",
+    "url": "https://itch.io/t/8017238/paid-artist-looking-for-artist-for-my-2d-mmo-sandbox",
+    "quality": "High Quality",
+    "budget": "$2–$3 per tile",
     "created_at": "2026-12-29T00:00:00Z"
   },
   {
@@ -381,18 +405,6 @@
     "url": "https://www.workwithindies.com/careers/blank-house-character-artist",
     "quality": "High Quality",
     "budget": "$25/hr",
-    "created_at": "2026-12-10T00:00:00Z"
-  },
-  {
-    "post_id": "itchio-paid-art-pixel-artist-snes-simcity-inspired",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered",
-    "author": "sisterrayray",
-    "title": "[Paid] [Art] Pixel artist wanted for a SNES SimCity-inspired city builder",
-    "content": "Indie developer working on a playable city builder in Godot inspired by SNES SimCity. Seeking a pixel artist to create a warm, readable 16-bit style set of building tiles (houses, corner shop, apartment building) with distinct personality. Reply with portfolio link and preferred contact method.",
-    "url": "https://itch.io/t/4371424/paid-art-pixel-artist-wanted-for-a-snes-simcity-inspired-city-builder",
-    "quality": "High Quality",
-    "budget": "Paid commission",
     "created_at": "2026-12-10T00:00:00Z"
   },
   {
@@ -1774,29 +1786,5 @@
     "quality": "High Quality",
     "budget": "$800 - $2,000",
     "created_at": "2026-10-06T00:00:00Z"
-  },
-  {
-    "post_id": "artstation-fair-play-labs-vfx-lead",
-    "platform": "ArtStation",
-    "source": "ArtStation Jobs",
-    "author": "Fair Play Labs",
-    "title": "VFX Lead – Freelance",
-    "content": "We are looking for an experienced VFX Game Lead – Freelance who can define, design, and drive the visual identity of our game's dynamic effects. In this role, you will take visual effects from initial 2D stylized concepts and particle sketches all the way to fully realized, high-performance 3D engine implementations.",
-    "url": "https://www.artstation.com/jobs/z9q1",
-    "quality": "High Quality",
-    "budget": "",
-    "created_at": "2026-10-06T00:00:00Z"
-  },
-  {
-    "post_id": "itch.io-clickclickkate-astronaut",
-    "platform": "itch.io",
-    "source": "Help Wanted or Offered - itch.io",
-    "author": "clickclickkate",
-    "title": "Artist wanted for animated astronaut character – indie colony sim",
-    "content": "Hi, I'm developing a top-down / high-three-quarter-view engineering colony simulation in Unity. I'm looking for a 2D artist/animator to create the game's astronaut character. The game has a clean, colourful, illustrated sci-fi style with strong outlines rather than realistic artwork. Cartoony ish. Readability and strong silhouette are most important.",
-    "url": "https://itch.io/t/7062497/paid-2d-art-animation-artist-wanted-for-animated-astronaut-character-indie-colony-sim",
-    "quality": "High Quality",
-    "budget": "",
-    "created_at": "2026-10-05T00:00:00Z"
   }
 ]
